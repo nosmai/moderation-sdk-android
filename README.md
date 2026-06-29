@@ -14,7 +14,7 @@ fully offline on the GPU/NPU. No frame or message leaves the device.
 ## Installation
 
 1. Download `nosmai-detection.aar` from the [latest release](https://github.com/nosmai/moderation-sdk-android/releases/latest).
-2. Drop it into your app module's `libs/` folder (`app/libs/nosmai-detection.aar`).
+2. Drop it into your app module's `libs/` folder (`app/libs/nosmai-detection.aar`; create the folder if it does not exist).
 3. Add it to `app/build.gradle.kts`:
 
 ```kotlin
