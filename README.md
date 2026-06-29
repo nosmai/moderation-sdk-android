@@ -8,6 +8,7 @@ fully offline on the GPU/NPU. No frame or message leaves the device.
 
 - Android 7.0 (API 24)+
 - `arm64-v8a` device (the SDK ships arm64 only)
+- Kotlin 2.2.0+ (the AAR is published with Kotlin 2.2.0 metadata)
 - A Nosmai license key (register your app's package id in the Nosmai portal)
 
 ## Installation
